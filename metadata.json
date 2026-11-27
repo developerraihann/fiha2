@@ -1,0 +1,6 @@
+{
+  "name": "Fiha — AI Personal Browser Assistant",
+  "description": "Personal AI companion and Chrome browser-control assistant with persistent memory, live female voice, and real-time web research in Bangla, Banglish, and English.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
